@@ -8,10 +8,10 @@ Tasks will cover a wide range of Data Science and Machine Learning problems util
 
 <pre>
 .
-├── task-1-iris/    # Project task covering classification on iris data
-├── task-2          # This will contain project task on housing price prediction
-├── .gitignore      # Files excluded from version control
-└── README.md       # This file
+├── task-1-iris/                    # Project task covering classification on iris data
+├── task-2-house-price-pred/        # Project task covering prediction on household price data
+├── .gitignore                      # Files excluded from version control
+└── README.md                       # This file
 </pre>
 
 ## Highlights
@@ -21,12 +21,26 @@ This section will feature summaries and highlights from the different project ta
 ### Iris Classification
 
 Confusion Matrix
+
 ![Confusion Matrix](./task-1-iris/images/confusion-matrix.png)
 
 Decision Boundary Visualization
+
 ![Decison Boundary Visualization](./task-1-iris/images/decison-boundary.png)
 
 Find details here: [Iris Classification README](./task-1-iris/README.md)
+
+### Household Price Prediction
+
+Actual vs Predicted plot
+
+![Actual vs Pred](./task-2-house-price-pred/images/actual_vs_pred.png)
+
+Residual distribution
+
+![Residuals Plot](./task-2-house-price-pred/images/residual.png)
+
+Find details here: [Household price prediction README](./task-2-house-price-pred/README.md)
 
 ## Usage Information and License
 
